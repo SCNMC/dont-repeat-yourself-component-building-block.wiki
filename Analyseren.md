@@ -4,7 +4,14 @@ Ik heb gekozen om de header/nav component te herontwerpen. Hiervoor ga ik de geh
 
 # Orienteren 
 
-Om wat inspiratie op te doen ben ik voornamelijk op dribble gaan kijken. Hier ben ik gaan kijken naar verschillende headers en navigation en de ontwerpen hiervan. Hierdoor kom ik ook op ideeën die ik kan gebruiken voor mijn morphological chart. 
+Om wat inspiratie op te doen ben ik voornamelijk op dribble gaan kijken. Hier ben ik gaan kijken naar verschillende headers en navigation en de ontwerpen hiervan. Hierdoor kom ik ook op ideeën die ik kan gebruiken voor mijn morphological chart.
+
+# Definition of done
+
+De volgende dingen moeten geïmplementeerd zijn om de header done te verklaren:
+- Responsive
+- Huisstijl
+- Header/nav is getest
 
 
 
