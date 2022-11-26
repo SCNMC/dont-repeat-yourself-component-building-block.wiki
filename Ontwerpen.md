@@ -13,4 +13,6 @@ Ik heb de header component geschetst op basis van atomic design. Hierin heb ik d
 
 <img width="700" alt="Schermafbeelding 2022-11-25 om 10 22 27" src="https://user-images.githubusercontent.com/90189750/203945631-541c8300-77eb-4967-a2cc-37732d503099.png">
 
+# Activity diagram
+
 
