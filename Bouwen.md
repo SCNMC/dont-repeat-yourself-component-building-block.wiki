@@ -14,5 +14,5 @@ Van het hamburger menu en de Navlinks heb ik 1 component gemaakt namelijk de Nav
 ### Organisms
 <img width="203" alt="Schermafbeelding 2022-12-04 om 19 43 31" src="https://user-images.githubusercontent.com/90189750/205509338-6d95fba6-ff78-4a32-b362-f70789de8370.png">
 
-Ik heb een header component aangemaakt en hier in een header tag ingezet met daarin het Nav component en het logo component. Dit is uiteindelijk mijn nieuwe component geworden namelijk de <HeaderV2>.
+Ik heb een header component aangemaakt en hier in een header tag ingezet met daarin het Nav component en het logo component. Dit is uiteindelijk mijn nieuwe component geworden namelijk de `HeaderV2`
 
