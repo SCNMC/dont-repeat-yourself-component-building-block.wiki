@@ -6,7 +6,7 @@ In de bouwfase ben ik mijn component gaan bouwen doormiddel van het design te vo
 
 Ik wil gaan bouwen volgens de Atomic design principes. Dit houd in dat ik mijn component opsplitst in atoms, molecules en organisms. Mijn component was de header. 
 ### Atoms
-Logo + Hamburger menu + Navlinks. Ik heb de header verdeelt in de logo en de navigatie. De logo is de naam van de website namelijke "cmd midterm" en hierbij heb ik aparte componenten gemaakt voor de navigatie en de links die hierbij horen.
+Logo + Hamburger menu + Navlinks. Ik heb de header verdeelt in de logo en de navigatie. De logo is de naam van de website namelijke "cmd midterm" en hierbij heb ik aparte componenten gemaakt voor de navigatie en de links die hierbij horen. Aan de navlinks heb ik props meegeven om het zo abstract mogelijk te maken.
 
 
 ### Molecules 
