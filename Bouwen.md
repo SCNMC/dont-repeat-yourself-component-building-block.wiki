@@ -16,3 +16,7 @@ Van het hamburger menu en de Navlinks heb ik 1 component gemaakt namelijk de Nav
 
 Ik heb een header component aangemaakt en hier in een header tag ingezet met daarin het Nav component en het logo component. Dit is uiteindelijk mijn nieuwe component geworden namelijk de `HeaderV2`
 
+# Activity diagram design mobile
+
+Op mobile heb ik een hamburger menu gebouwd die een kleine animation heeft wanneer je hierop klikt. Daarnaast komt ook het menu tevoorschijn met een transition. 
+
