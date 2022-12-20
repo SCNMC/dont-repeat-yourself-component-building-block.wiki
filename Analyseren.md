@@ -16,11 +16,13 @@ De volgende dingen moeten geïmplementeerd zijn om de header done te verklaren:
 
 
 # Morphological chart
-<img width="500" alt="Schermafbeelding 2022-11-23 om 13 09 09" src="https://user-images.githubusercontent.com/90189750/203543411-85b7afa4-1a63-421a-ae78-d289d4bfd626.png">
+<img width="776" alt="Schermafbeelding 2022-12-20 om 17 07 34" src="https://user-images.githubusercontent.com/90189750/208712371-c35594c8-867b-4711-8c4b-848bc35c4023.png">
+
 
 Ik ben hier voornamelijk gaan kijken hoe mijn header en nav er uit ziet op full screen en mobile. Ik heb gekeken naar wat voor soort header ik wil. De volgende opties heb ik bekeken.
 
-- Zowel voor desktop en mobile een hamburger menu die fixed is
+- Zowel voor desktop en mobile een hamburger menu
+- Hamburger menu heeft een transition
 - Een list menu voor desktop en een hamburger menu voor mobile 
-- Hamburger menu voor desktop en mobile die sticky is. Hamburger menu heeft een transition
-
+- Hamburger menu voor desktop en mobile die sticky is.
+- List menu en hamburger menu die sticky is.
