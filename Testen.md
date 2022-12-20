@@ -1,1 +1,3 @@
-d
+# Testen
+
+Ik heb mijn component tijden het bouwen al getest op de werking. Hierna heb ik het gepushed en een pull request aangemaakt. Boudewijn en Daan hebben mijn code reviewed en hierop feedback gegeven. Als er iets aangepast moest worden werd dit in de pull request dan ook beschreven. Ik heb het hierna aangepast en opnieuw gepushed. Na goedkeuring werd het component in de component library gezet.
